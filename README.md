@@ -4,6 +4,8 @@ Interaktives 3D-Modell der Passauer Kernstadt (4 × 3 km, Hbf bis Dreiflüsseeck
 Innstadt, Ilzstadt) plus 3 km Umgebungsring – vollständig aus amtlichen Geodaten abgeleitet.
 Verstecktes Extra: [Malgersdorf bis Arnstorf](#verstecktes-extra-malgersdorf-bis-arnstorf) (dreimal auf den Titel „Passau“ klicken).
 
+**Online ansehen:** https://czaded.github.io/passau-3d/
+
 ## Start
 
 ```bash
